@@ -1,0 +1,10 @@
+== suite_r3_20261017
+Debussy  held %  71.2  R splay %  48.6  R hyper %   4.2  R flop %   0.0  L splay %   1.2  L hyper %   6.2  L flop %   0.3  overlap %  38.6  stroke mm   3.8  wrist z p90 L 63 R 38 mm
+Rach     held %  50.9  R splay %  37.8  R hyper %   7.5  R flop %   0.6  L splay %  59.5  L hyper %  13.7  L flop %   3.0  overlap %  19.8  stroke mm  14.3  wrist z p90 L 43 R 42 mm
+Chopin   held %  49.9  R splay %   7.7  R hyper %   0.7  R flop %   0.4  L splay %   7.8  L hyper %   0.7  L flop %   0.5  overlap %   3.2  stroke mm  10.3  wrist z p90 L 49 R 49 mm
+suite    held %  51.2  R splay %  19.2  R hyper %   2.7  R flop %   0.4  L splay %  19.3  L hyper %   4.4  L flop %   1.1  overlap %  10.9  stroke mm  12.0  wrist z p90 L 49 R 47 mm
+== suite_v3_20261017
+Debussy  held %  75.2  R splay %  47.1  R hyper %   3.2  R flop %   0.0  L splay %   0.0  L hyper %   0.4  L flop %   0.3  overlap %   0.9  stroke mm   9.2  wrist z p90 L 48 R 39 mm
+Rach     held %  41.9  R splay %  44.1  R hyper %   3.1  R flop %   1.2  L splay %  48.0  L hyper %   7.9  L flop %   0.9  overlap %  21.7  stroke mm  22.6  wrist z p90 L 47 R 47 mm
+Chopin   held %  49.9  R splay %   6.6  R hyper %   0.8  R flop %   0.3  L splay %   7.2  L hyper %   0.7  L flop %   0.9  overlap %   2.5  stroke mm  13.3  wrist z p90 L 48 R 49 mm
+suite    held %  48.0  R splay %  19.8  R hyper %   1.6  R flop %   0.5  L splay %  16.1  L hyper %   2.4  L flop %   0.8  overlap %   6.9  stroke mm  15.6  wrist z p90 L 48 R 48 mm

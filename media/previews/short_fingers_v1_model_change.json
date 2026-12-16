@@ -1,0 +1,97 @@
+{
+  "hand_model_id": "short-fingers-v1",
+  "status": "asset_changed_static_verified",
+  "palm_changed": false,
+  "uniform_hand_scale_changed": false,
+  "before": {
+    "L": {
+      "finger_chain_mm": [
+        87.55978389572914,
+        70.14596882587102,
+        81.31373815448727,
+        75.10105631285333,
+        52.64995514673302
+      ],
+      "palm_wrist_middle_mcp_mm": 95.43937099562672
+    },
+    "R": {
+      "finger_chain_mm": [
+        87.55978389572914,
+        70.14596882587102,
+        81.31373815448727,
+        75.10105631285333,
+        52.64995514673302
+      ],
+      "palm_wrist_middle_mcp_mm": 95.43937099562672
+    }
+  },
+  "after": {
+    "L": {
+      "finger_chain_mm": [
+        80.45519494001091,
+        57.51968822018935,
+        66.67720201517096,
+        61.58281755494573,
+        43.1729776513248
+      ],
+      "palm_wrist_middle_mcp_mm": 95.43937099562672
+    },
+    "R": {
+      "finger_chain_mm": [
+        80.45519494001091,
+        57.51968822018935,
+        66.67720201517096,
+        61.58281755494573,
+        43.1729776513248
+      ],
+      "palm_wrist_middle_mcp_mm": 95.43937099562672
+    }
+  },
+  "assets": {
+    "mpfb_hands.blend": "43abb213688602ffa54c1feb145afd938f05484ac3a15092ffa472addc2bfd72",
+    "skeleton.json": "c1bf525ce9c9ceff5d46554e2e2ca7c315f470cce52dd9f5c5ea99ab0a5018bd",
+    "skin_bind.npz": "852695737fa6b66304cfde771918505eedad66fce3417484d7cc18a0dc994b25",
+    "mpfb_hands.json": "a9b64c1986a9f37a1a1caa9cf7e677500a68937731c35ba1c7a104edf14c4f32"
+  },
+  "skin_tests_passed": 8,
+  "blender_skin_parity": {
+    "source": "/home/frosty40/h3/rig_realism/artifacts/realism/short_fingers_model_v1/after/preview.anim.json",
+    "hand_scale": 0.7284,
+    "surface": "normalized_linear_blend_then_catmull_clark",
+    "subdivision_levels": 2,
+    "limit_surface": true,
+    "boundary_smooth": "ALL",
+    "tolerance_mm": 0.01,
+    "records": [
+      {
+        "frame": 0,
+        "side": "both",
+        "vertices": 56338,
+        "data_file": "/home/frosty40/h3/rig_realism/artifacts/realism/short_fingers_model_v1/PARITY_frame0.npz",
+        "scene_box_maximum_error_mm": 9.58917037508859e-05,
+        "topology_count_matches": true,
+        "vertex_mapping_bijective": true,
+        "surface_faces_match": true,
+        "maximum_error_mm": 0.0008329326048653866,
+        "rms_error_mm": 0.0005590303037394345
+      },
+      {
+        "frame": 1,
+        "side": "both",
+        "vertices": 56338,
+        "data_file": "/home/frosty40/h3/rig_realism/artifacts/realism/short_fingers_model_v1/PARITY_frame1.npz",
+        "scene_box_maximum_error_mm": 9.58917037508859e-05,
+        "topology_count_matches": true,
+        "vertex_mapping_bijective": true,
+        "surface_faces_match": true,
+        "maximum_error_mm": 0.0008583413261610527,
+        "rms_error_mm": 0.0005647923906578052
+      }
+    ],
+    "passed": true,
+    "validation": "complete"
+  },
+  "static_visual_review": "Shorter fingers visible against unchanged palm; no obvious knuckle pinch/disconnect in two reviewed poses. Slightly sturdy fingers remain.",
+  "motion_accepted": false,
+  "old_motion_valid_for_new_model": false
+}

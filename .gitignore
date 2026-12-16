@@ -1,0 +1,41 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.venv*/
+venv/
+*.egg-info/
+dist/
+build/
+
+# Large generated outputs, renders, and caches
+artifacts/
+work/
+models/
+ComfyUI/
+*.log
+*.wav
+*.mp3
+*.flac
+*.m4a
+*.mov
+*.ckpt
+*.onnx
+*.safetensors
+*.task
+*.pth
+
+# Exclude large media by default, except curated previews & diagnostic plots
+*.mp4
+*.png
+*.jpg
+*.jpeg
+!media/previews/**
+!lab/plots/**
+
+# Exclude heavy raw Blender/NumPy caches outside tracked hand models
+*.blend1
+*.blend2
+*.tmp
+.DS_Store

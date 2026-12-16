@@ -1,0 +1,2 @@
+=== B thumb only (cmc -30..50)
+  total |dx| 43 mm

@@ -1,0 +1,4 @@
+=== A fingers only (mcp ±30, edge ±35)
+-- current (comfort_abd 5)
+  2-5 141            dx {2: -0.1, 5: -3.1}                           dz {2: -0.1, 5: 1.0}                        abd at limit [5]
+  total |dx| 14 mm

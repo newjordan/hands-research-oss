@@ -1,0 +1,111 @@
+{
+  "schema": "piano-rig-repertoire/v1",
+  "version": 2,
+  "challenge_every_candidates": 3,
+  "seed": 20261012,
+  "notes": [
+    "Split by source composition, not passage or random notes. Knights Suite shares source material with Debussy/Rachmaninoff/Chopin; none is an independent holdout.",
+    "Validation pieces are new to this ablation, not certified historically unseen across all project work. Selection and candidate hashes freeze before solving; validation cannot be reused for tuning without retiring it and obtaining fresh validation pieces.",
+    "Random draws are uniform over songs without replacement per seeded epoch, then uniform over eligible note-onset anchors. Never redraw because of bad results. Log a failure or empty case.",
+    "Current corpus is small and classical. It cannot certify arbitrary repertoire; augment with independently sourced unfamiliar pieces, dense/fast/repeated-note/leap/black-key and hand-overlap cases, and measured hand-scale variation.",
+    "No promotion from a short window: all original note onsets/holds, anatomical/speed constraints, sampled and continuous actual surfaces, action semantics and source audio still require independent gates.",
+    "Version 1 retained unchanged; v2 validation contains three independently sourced public-domain engraving MIDI pieces not tuned on rig results. Brahms/Mozart are retired to development after their failures were inspected.",
+    "Czerny Op840 No3, Burgmuller Op100 No2, Clementi Op36 No1 movement1 imported with per-piece metadata, exact file hashes and input-only movement correction. Freeze before rig results; no easier redraw."
+  ],
+  "songs": [
+    {
+      "id": "knights_suite",
+      "midi": "examples/piano/knights_suite.mid",
+      "feeling": "examples/piano/knights_suite.feeling.json",
+      "split": "development",
+      "source_families": [
+        "knights_theme",
+        "debussy_clair",
+        "rach_op3_2",
+        "chopin_nocturne20"
+      ],
+      "license": "CC-BY-SA-4.0"
+    },
+    {
+      "id": "debussy_clair",
+      "midi": "examples/piano/clair_de_lune.mid",
+      "feeling": "examples/piano/clair_de_lune.feeling.json",
+      "split": "development",
+      "source_families": [
+        "debussy_clair"
+      ],
+      "license": "Public Domain"
+    },
+    {
+      "id": "rach_op3_2",
+      "midi": "examples/piano/rach_prelude_op3_no2.mid",
+      "split": "development",
+      "source_families": [
+        "rach_op3_2"
+      ],
+      "license": "CC-BY-SA-4.0"
+    },
+    {
+      "id": "chopin_nocturne20",
+      "midi": "examples/piano/chopin_nocturne_cs_minor_posth.mid",
+      "split": "development",
+      "source_families": [
+        "chopin_nocturne20"
+      ],
+      "license": "Public Domain recording; transcription uncertainty"
+    },
+    {
+      "id": "mozart_k331_3",
+      "midi": "examples/piano/KV331_3_RondoAllaTurca.mid",
+      "split": "development",
+      "source_families": [
+        "mozart_k331_3"
+      ],
+      "license": "Public Domain",
+      "validation_retired": "Inspected in contact experiments 2026-10-13; not unseen validation"
+    },
+    {
+      "id": "brahms_op118_2",
+      "midi": "examples/piano/brahms_intermezzo_op118_no2.mid",
+      "split": "development",
+      "source_families": [
+        "brahms_op118_2"
+      ],
+      "license": "Public Domain",
+      "validation_retired": "Inspected in contact experiments 2026-10-13; not unseen validation"
+    },
+    {
+      "id": "czerny_op840_3",
+      "midi": "examples/piano/czerny_op840_no3.mid",
+      "split": "validation",
+      "source_families": [
+        "czerny_op840_3"
+      ],
+      "license": "Public Domain",
+      "midi_sha256": "8bbe2f4e99c5cffc46904c927e326e1ec084f580fe142fb5397131a896fb7399",
+      "provenance": "lab/references/c2_contact_20261013/new_repertoire_provenance.json"
+    },
+    {
+      "id": "burgmuller_op100_2",
+      "midi": "examples/piano/burgmuller_op100_no2.mid",
+      "split": "validation",
+      "source_families": [
+        "burgmuller_op100_2"
+      ],
+      "license": "Public Domain",
+      "midi_sha256": "9b689a9b3f178e7bb2b5899d0559e223e9d8de7081d83fc087760ac2b4d378e1",
+      "provenance": "lab/references/c2_contact_20261013/new_repertoire_provenance.json"
+    },
+    {
+      "id": "clementi_op36_1",
+      "midi": "examples/piano/clementi_op36_no1_mvt1.mid",
+      "split": "validation",
+      "source_families": [
+        "clementi_op36_1"
+      ],
+      "license": "Public Domain",
+      "midi_sha256": "365dc51f22f89c005d71343df592d9b08fdc314042027989557f1eebcd8bc107",
+      "provenance": "lab/references/c2_contact_20261013/new_repertoire_provenance.json"
+    }
+  ]
+}
