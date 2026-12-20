@@ -2,7 +2,7 @@
 
 Open-source research repository for **articulated piano hand kinematics, continuous interval-contact planning, realistic skin-pad deformation, and empirical hand-motion evaluation**.
 
-This repository packages the complete hands research codebase, test suite, experimental notebooks, hand model definitions, literature reviews, chronological research handoffs, and curated visual previews under the **MIT License**.
+This repository packages the complete hands research codebase, test suite, experimental notebooks, hand model definitions, literature reviews, chronological research handoffs, and curated visual previews under the **MITNC-1.0 License** (MIT + NO CLAUDE).
 
 ![Short-fingers-v1 model comparison](media/previews/short_fingers_v1_model_comparison.png)
 
@@ -66,6 +66,6 @@ Lightweight previews are included in [`media/previews/`](media/previews/):
 
 ## License & Notices
 
-- Licensed under the [MIT License](LICENSE).
+- Licensed under the [MITNC-1.0 License](LICENSE) (MIT + NO CLAUDE).
 - See [NOTICE_FurElise.md](NOTICE_FurElise.md) for third-party musical score attribution.
 - Heavy raw renders, video caches, and third-party reference PDFs/papers are intentionally excluded from this repository to keep it lightweight and clean for open-source distribution.
